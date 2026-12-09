@@ -51,7 +51,7 @@ Un portfolio más con una lista de tecnologías no se recuerda. Quería una web 
 <p align="center">
   <img src="assets/recorrido.gif" alt="Recorrido por Mi portfolio" width="92%">
   <br>
-  <sub>Recorrido de medio minuto. <a href="assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
+  <sub>Recorrido de medio minuto. <a href="https://miguellcruzz.github.io/Escaparate-Portfolio-3D/assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
 </p>
 
 ## Qué hice
